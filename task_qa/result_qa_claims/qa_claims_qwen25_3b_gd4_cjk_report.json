@@ -1,0 +1,439 @@
+{
+  "summary": {
+    "total_items": 1529,
+    "fixed_options": 49
+  },
+  "details": [
+    {
+      "item_index": 6,
+      "question_preview": "SASRec và BERT4Rec khác nhau chủ yếu ở những điểm nào?",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "SASRec và BERT4Rec khác nhau chủ yếu ở điểm SASRec unidirectional – Next-item prediction而BERT4Rec则是bidirectional – Cloze objective."
+        }
+      ]
+    },
+    {
+      "item_index": 121,
+      "question_preview": "Theo tài liệu, pgloader cho phép thực hiện những tác vụ nào, và pg-chameleon được dùng trong trường hợp nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Pgloader cho phép thực hiện tác vụ ánh xạ kiểu dữ liệu, chọn bảng, và quản lý schema, trong khi pg-chameleon được用於近似实时地同步 MySQL 数据到 PostgreSQL。."
+        }
+      ]
+    },
+    {
+      "item_index": 154,
+      "question_preview": "Đặc điểm của một vector không phải là one-hot encoding là gì?",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "特徵不是 one-hot encoding 的一個向量是什麼？[1, 0, 1, 1]."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "特徵不是 one-hot encoding 的一個是什麼？[1, 0, 0, 0]."
+        }
+      ]
+    },
+    {
+      "item_index": 156,
+      "question_preview": "Tóm tắt các nội dung chính của văn bản Public_182 về tấn công DoS/DDoS.",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Văn bản Public_182 tóm tắt các loại tấn công DoS/DDoS mà không phân析后果或差异。."
+        }
+      ]
+    },
+    {
+      "item_index": 216,
+      "question_preview": "Các bước cơ bản trong quy trình phân tích rủi ro an toàn mạng?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Các bước cơ bản trong quy trình phân析风险分析是确定威胁、分类服务和权限访问。."
+        },
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Các bước cơ bản trong quy trình phân析风险分析网络是确定威胁、多层防护和使用IDS/IPS。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Các bước cơ bản trong quy trình phân析风险分析分别是：确定资产、识别威胁、评估漏洞、估计风险。."
+        }
+      ]
+    },
+    {
+      "item_index": 332,
+      "question_preview": "Sâu Nimda có điểm đặc biệt gì trong phương thức lây lan?",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Sâu Nimda có điểm đặc biệt在于方式传播的是只通过共享文件夹。."
+        }
+      ]
+    },
+    {
+      "item_index": 514,
+      "question_preview": "Q-Learning và SARSA khác nhau chủ yếu ở điểm nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Q-Learning và SARSA khác nhau chủ yếu ở điểm Q-Learning là On-policy而SARSA是Off-policy。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Q-Learning và SARSA khác nhau chủ yếu ở điểm Q-Learning là Off-policy而SARSA是On-policy。."
+        }
+      ]
+    },
+    {
+      "item_index": 612,
+      "question_preview": "Trong ROI pooling, để tạo ra output có kích thước 4x4, mỗi vùng quan tâm (ROI) được chia thành bao nhiêu phân vùng con để thực hiện pooling?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Trong ROI pooling, để tạo ra output có kích thước 4x4, 每个区域关注点 (ROI) 被分成 1 个子分区来进行池化。."
+        },
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Trong ROI pooling, để tạo ra output có kích thước 4x4, 每个区域关注点 (ROI) 被分成两部分进行池化。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Trong ROI pooling, để tạo ra output có kích thước 4x4, 每个区域关注点 (ROI) 被分成三个子分区来进行池化。."
+        },
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Trong ROI pooling, để tạo ra output có kích thước 4x4, 每个区域关注点 (ROI) 被分成 4 个子分区来进行池化。."
+        }
+      ]
+    },
+    {
+      "item_index": 644,
+      "question_preview": "Học phần Nhập môn ngành CNTT trang bị cho sinh viên những kỹ năng nào ngoài kiến thức chuyên ngành?",
+      "hits": [
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Học phần Nhập môn ngành CNTT trang bị cho sinh viên kỹ năng phân析财务情况之外的其他技能。."
+        }
+      ]
+    },
+    {
+      "item_index": 675,
+      "question_preview": "Histogram Equalization (HE) và Contextual Visual Contrast (CVC) có hạn chế gì?",
+      "hits": [
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Histogram Equalization (HE) và Contextual Visual Contrast (CVC) có hạn chế在于仅处理颜色的HE以及仅应用于视频的CVC。."
+        }
+      ]
+    },
+    {
+      "item_index": 687,
+      "question_preview": "Trong tài liệu Public_197, đâu là một lợi ích của AI đối với học sinh và một thách thức của AI đối với nhà trường?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Học sinh获益于得到即时反馈，而学校则面临设备不足和科技技能的限制。."
+        },
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Học sinh获益于AI减少与教师的交流需求，而学校则面临过多技术设备的问题。."
+        },
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Học sinh获益于免学费，而学校面临数据安全的挑战。."
+        }
+      ]
+    },
+    {
+      "item_index": 713,
+      "question_preview": "Theo tài liệu, điểm khác biệt chính giữa tường lửa có trạng thái (Stateful) và không trạng thái (Stateless) là gì?",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Theo tài liệu, Tường防火器状态（Stateful）和不状态（Stateless）的主要区别在于，不状态防火器比状态防火器更安全。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Theo tài liệu, Tường防火器状态（Stateful）和不状态（Stateless）的主要区别在于，状态防火器能够保存用户状态，而无状态防火器则无法做到。."
+        },
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Theo tài liệu, Tường防火墙的状态式（Stateful）和非状态式（Stateless）的主要区别在于，状态式仅在应用层过滤，而非状态式则在网络层过滤。."
+        }
+      ]
+    },
+    {
+      "item_index": 803,
+      "question_preview": "Định nghĩa của SQL và ORM là gì",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "SQL là ngôn ngữ truy vấn cơ sở dữ liệu phổ biến nhất, được使用广泛地用于创建和执行数据库查询。ORM是介于应用程序和数据库之间的中间层，允许通过使用对象和面向对象编程来查询数据，而不是传统的SQL。ORM流行的示例包括Hibernate for Java、Ent"
+        },
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "SQL là ngôn ngữ truy vấn cơ sở dữ liệu phổ biến nhất, được使用广泛地用于创建和执行数据库查询。ORM是介于应用程序和数据库之间的中间层，允许通过使用对象和面向对象编程来查询数据，而不是传统的SQL。."
+        }
+      ]
+    },
+    {
+      "item_index": 821,
+      "question_preview": "Văn bản phân biệt “di chuyển cơ sở dữ liệu” và “sao chép cơ sở dữ liệu” như thế nào?",
+      "hits": [
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Di chuyển cơ sở dữ liệu chỉ áp dụng với PostgreSQL而拷贝数据库则仅适用于MySQL。."
+        }
+      ]
+    },
+    {
+      "item_index": 834,
+      "question_preview": "Vì sao kẻ tấn công lại có thể lợi dụng TCP handshake để thực hiện SYN flood attack?",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "因为TCP握手要求立即传输HTTP GET，所以攻击者可以利用此特性进行SYN Flood攻击。."
+        }
+      ]
+    },
+    {
+      "item_index": 894,
+      "question_preview": "Theo tài liệu Public_264, logic bomb khác virus ở điểm nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Logic bomb khác virus ở điểm rằng logic bomb tự lây lan sữ,而不是病毒需要满足特定条件才能激活。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Logic bomb khác virus ở điểm logic bomb tự động lây qua email而病毒则需要用户行为触发。."
+        }
+      ]
+    },
+    {
+      "item_index": 915,
+      "question_preview": "Theo tài liệu Public_067, kiến trúc kiểm thử tự động bao gồm những yếu tố nào?",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Kiến trúc kiểm thử tự động theo tài liệu Public_067 bao gồm những yếu tố là đánh giá (so sánh, báo cáo, phân析)."
+        }
+      ]
+    },
+    {
+      "item_index": 926,
+      "question_preview": "Trình bày kiến trúc tổng thể và các kỹ thuật AI chủ chốt trong hệ thống phát hiện – ứng phó sự cố an ninh mạng, đồng thời giải thích vai trò của học sâu và khả ",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Kiến trúc tổng thể và các kỹ thuật AI chủ chốt trong hệ thống phát hiện – ứng phó sự cố an ninh mạng gồm: tầng thu thập (syslog, gói tin), phân tích ML (supervi"
+        }
+      ]
+    },
+    {
+      "item_index": 933,
+      "question_preview": "GRU4Rec và BERT4Rec khác nhau chủ yếu ở điểm nào?",
+      "hits": [
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "GRU4Rec và BERT4Rec khác nhau chủ yếu ở GRU4Rec dựa trên GRU而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而"
+        }
+      ]
+    },
+    {
+      "item_index": 941,
+      "question_preview": "Qua các nội dung được trình bày, có thể rút ra nhận định tổng quan nào về vai trò của tường lửa và IDS/IPS trong bảo mật hệ thống?",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Qua các nội dung được trình bày, Tường防火墙和IDS/IPS chỉ cần thiết khi không có tường防火墙。."
+        }
+      ]
+    },
+    {
+      "item_index": 965,
+      "question_preview": "Phân loại Naive Bayes đòi hỏi tính các xác suất điều kiện thành phần P(xi | cj) = nc / n. Trong một số trường hợp thực tế, nc có thể rất nhỏ, thậm chí = 0. Khi ",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Khi nc có thể rất nhỏ甚至0, trong phân loại Naive Bayes sẽ được sử dụng kỹ thuật Làm trơn."
+        }
+      ]
+    },
+    {
+      "item_index": 988,
+      "question_preview": "Dòng điện một chiều (DC) là gì và định luật Ohm liên quan như thế nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Dòng điện một chiều (DC) là dòng điện thay đổi liên tục theo hai hướng, tỉ lệ thuận với điện áp; định luật Ohm liên quan đến mối quan hệ giữa dòng điện, điện áp"
+        }
+      ]
+    },
+    {
+      "item_index": 999,
+      "question_preview": "Tổng quan Devops dành cho người mới bắt đầu là gì?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "DevOps dành cho người mới bắt đầu là vừa tham gia phân析业务、编程."
+        }
+      ]
+    },
+    {
+      "item_index": 1032,
+      "question_preview": "Với mối hàn góc ngắt quãng, ngoài các kích thước cơ bản cần bổ sung thêm thông số nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Mối hàn góc ngắt quãng ngoài các kích thước cơ bản还需补充添加的参数是焊缝直径。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Mối hàn góc ngắt quãng ngoài các kích thước cơ bản还需补充热熔流温度。."
+        }
+      ]
+    },
+    {
+      "item_index": 1057,
+      "question_preview": "Tóm tắt các loại cáp quang phổ biến và ứng dụng của chúng.",
+      "hits": [
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "FTTH cho hộ gia đình là một trong những loại cáp quang phổ biến và được广泛应用在家庭网络连接中。."
+        }
+      ]
+    },
+    {
+      "item_index": 1184,
+      "question_preview": "Bộ truyền xích khác bộ truyền đai ở điểm nào?",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Bộ truyền xích khác bộ truyền đai ở điểm xích dễ trượt而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而而"
+        },
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Bộ truyền xích khác bộ truyền đai ở điểm xích truyền động bằng ăn khớp而部傳軛則與部傳帶於傳動方式上有所不同而部傳帶則利用摩擦力进行传递。."
+        }
+      ]
+    },
+    {
+      "item_index": 1287,
+      "question_preview": "Êbônit và bakêlit giống và khác nhau thế nào về điện bền và ứng dụng?",
+      "hits": [
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Bakêlit và êbônit khác nhau về điện bền và ứng dụng, bakêlit dùng nhiều trong tụ điện而êbônit dùng trong biến áp."
+        }
+      ]
+    },
+    {
+      "item_index": 1307,
+      "question_preview": "Trong quy trình phát triển phần mềm, hoạt động “tích hợp các đơn vị, mô-đun” thuộc công đoạn nào?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Phát triển phần mềm gồm hoạt động “tích hợp các đơn vị, mô-đun” thuộc công đoạn Phân析和设计."
+        }
+      ]
+    },
+    {
+      "item_index": 1336,
+      "question_preview": "Khi lùi xe ghép ngang vào nơi đỗ, tại sao cần dừng xe khi đuôi xe ngang với đầu xe phía trước?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Khi lùi xe ghép ngang vào nơi đỗ, Dừng xe khi đuôi xe ngang với đầu xe phía trước是为了检查左侧后视镜。."
+        },
+        {
+          "option_index": 1,
+          "field": "claim",
+          "preview": "Khi lùi xe ghép ngang vào nơi đỗ, Dừng xe khi đuôi xe ngang với đầu xe phía trước是为了让车辆靠近人行道。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Khi lùi xe ghép ngang vào nơi đỗ, Dừng xe khi đuôi xe ngang với đầu xe phía trước是为了确保在倒车进入停车位时的位置合适。."
+        }
+      ]
+    },
+    {
+      "item_index": 1459,
+      "question_preview": "Trong thực hành lái xe ô tô thì căn đường là gì và phương pháp căn đường nào thường được áp dụng?",
+      "hits": [
+        {
+          "option_index": 3,
+          "field": "claim",
+          "preview": "Căn đường trong thực hành lái xe ô tô là con đường mà người驾驶者需要掌握的路线，而B和C通常被用来描述不同的方法进行路径规划。."
+        }
+      ]
+    },
+    {
+      "item_index": 1505,
+      "question_preview": "Tại sao cần bật đèn xin đường bên phải khi bắt đầu ghép xe dọc hoặc ngang vào nơi đỗ?",
+      "hits": [
+        {
+          "option_index": 0,
+          "field": "claim",
+          "preview": "Bật đèn xin đường bên phải khi bắt đầu ghép xe dọc atau ngang vào nơi đỗ是为了增加观察后视镜时的亮度。."
+        },
+        {
+          "option_index": 2,
+          "field": "claim",
+          "preview": "Bật đèn xin đường bên phải khi bắt đầu ghép xe dọc atau ngang vào nơi đỗ是为了检查车辆右侧的安全。."
+        }
+      ]
+    }
+  ]
+}

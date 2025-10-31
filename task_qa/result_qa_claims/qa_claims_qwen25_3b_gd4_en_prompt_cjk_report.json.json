@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "total_items": 1529,
+    "findings": 3
+  },
+  "findings": [
+    {
+      "item_index": 941,
+      "field": "options[2].claim",
+      "preview": "Qua các nội dung được trình bày, Tường phòng cháy chữa大火器 và IDS/IPS chỉ cần thiết khi không có Tường phòng cháy chữa大火器.",
+      "matches": [
+        {
+          "pos": 54,
+          "char": "大"
+        },
+        {
+          "pos": 55,
+          "char": "火"
+        },
+        {
+          "pos": 56,
+          "char": "器"
+        },
+        {
+          "pos": 117,
+          "char": "大"
+        },
+        {
+          "pos": 118,
+          "char": "火"
+        },
+        {
+          "pos": 119,
+          "char": "器"
+        }
+      ]
+    },
+    {
+      "item_index": 1190,
+      "field": "options[3].claim",
+      "preview": "每一個無線裝置 FSMBL-001 最多可管理 300 個 WSD-1 火警煙霧偵測器。.",
+      "matches": [
+        {
+          "pos": 0,
+          "char": "每"
+        },
+        {
+          "pos": 1,
+          "char": "一"
+        },
+        {
+          "pos": 2,
+          "char": "個"
+        },
+        {
+          "pos": 3,
+          "char": "無"
+        },
+        {
+          "pos": 4,
+          "char": "線"
+        },
+        {
+          "pos": 5,
+          "char": "裝"
+        },
+        {
+          "pos": 6,
+          "char": "置"
+        },
+        {
+          "pos": 18,
+          "char": "最"
+        },
+        {
+          "pos": 19,
+          "char": "多"
+        },
+        {
+          "pos": 20,
+          "char": "可"
+        },
+        {
+          "pos": 21,
+          "char": "管"
+        },
+        {
+          "pos": 22,
+          "char": "理"
+        },
+        {
+          "pos": 28,
+          "char": "個"
+        },
+        {
+          "pos": 36,
+          "char": "火"
+        },
+        {
+          "pos": 37,
+          "char": "警"
+        },
+        {
+          "pos": 38,
+          "char": "煙"
+        },
+        {
+          "pos": 39,
+          "char": "霧"
+        },
+        {
+          "pos": 40,
+          "char": "偵"
+        },
+        {
+          "pos": 41,
+          "char": "測"
+        },
+        {
+          "pos": 42,
+          "char": "器"
+        },
+        {
+          "pos": 43,
+          "char": "。"
+        }
+      ]
+    },
+    {
+      "item_index": 1262,
+      "field": "options[3].claim",
+      "preview": "Entropy Regularization trong RL chỉ được sử dụng trong Q-learning và không áp dụng cho Policy Gradient, khuyến khích độ不确定性.",
+      "matches": [
+        {
+          "pos": 119,
+          "char": "不"
+        },
+        {
+          "pos": 120,
+          "char": "确"
+        },
+        {
+          "pos": 121,
+          "char": "定"
+        },
+        {
+          "pos": 122,
+          "char": "性"
+        }
+      ]
+    }
+  ]
+}
